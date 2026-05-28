@@ -1,4 +1,4 @@
-# 🔐 Zero to Job-Ready Security Engineer: 2026 Roadmap
+# Zero to Job-Ready Security Engineer: 2026 Roadmap
 
 ![Role](https://img.shields.io/badge/Role-Security_Engineer-red?style=for-the-badge&logo=hackthebox)
 ![Track](https://img.shields.io/badge/Track-AppSec_%2B_Purple_Team-purple?style=for-the-badge)
@@ -15,7 +15,7 @@ A structured, technical roadmap from zero to job-ready as a **Security Engineer*
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [Ground Rules](#ground-rules)
 - [Phase 1: Foundations](#phase-1-foundations-the-non-negotiables)
@@ -48,7 +48,7 @@ A structured, technical roadmap from zero to job-ready as a **Security Engineer*
 
 ---
 
-## ⚡ Ground Rules
+## Ground Rules
 
 > [!IMPORTANT]
 > These are non-negotiable prerequisites before starting. Skip them and you will struggle.
@@ -62,7 +62,7 @@ A structured, technical roadmap from zero to job-ready as a **Security Engineer*
 
 ---
 
-## 🏗️ Phase 1: Foundations — The Non-Negotiables
+## Phase 1: Foundations — The Non-Negotiables
 
 **Duration:** 6 to 8 Weeks
 
@@ -639,7 +639,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## 📜 Phase 5: Certifications, Portfolio, and Job Preparation
+## Phase 5: Certifications, Portfolio, and Job Preparation
 
 **Duration:** 4 to 6 Weeks active prep (run parallel to Phases 3 and 4)
 
@@ -701,7 +701,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## 🔁 Phase 6: Continuous Development
+## Phase 6: Continuous Development
 
 **Duration:** Ongoing. This phase never ends.
 
@@ -733,7 +733,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## 🧪 Vulnerable Lab Environments
+## Vulnerable Lab Environments
 
 > [!WARNING]
 > Install these locally. No excuses. Labs are not optional — they are the core of this roadmap.
@@ -753,7 +753,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## ⏱️ 90-Day Quick-Start Schedule
+## 90-Day Quick-Start Schedule
 
 | Week | Focus | Daily Time |
 |---|---|---|
