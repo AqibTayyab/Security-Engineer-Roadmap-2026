@@ -181,7 +181,7 @@ A structured, technical roadmap from zero to job-ready as a **Security Engineer*
 
 ---
 
-## ⚔️ Phase 2: Offensive Security
+## Phase 2: Offensive Security
 
 **Duration:** 10 to 14 Weeks
 
@@ -430,7 +430,7 @@ python3 GetNPUsers.py domain.local/ -usersfile users.txt -no-pass
 
 ---
 
-## 🛡️ Phase 3: Defensive Engineering
+## Phase 3: Defensive Engineering
 
 **Duration:** 8 to 10 Weeks
 
@@ -542,7 +542,7 @@ python3 vol.py -f memory.dmp windows.netscan
 
 ---
 
-## 🟣 Phase 4: Purple Teaming and Advanced Specializations
+## Phase 4: Purple Teaming and Advanced Specializations
 
 **Duration:** 8 to 10 Weeks
 
@@ -769,7 +769,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## 🔗 Additional Resources
+## Additional Resources
 
 - 📺 **Watch the Series:** [Cybersecurity Deep Dives in Urdu/Hindi](https://www.youtube.com/@MuhammadAqibTayyab)
 - 🛡️ **Previous Module:** [OSI Model: Network Architecture & Security Deep-Dive](https://github.com/AqibTayyab/OSI-Model-Security-Deep-Dive)
@@ -778,7 +778,7 @@ eval(userInput);                      // Code injection
 
 ---
 
-## 🙋‍♂️ Author
+## Author
 
 **Muhammad Aqib Tayyab** — AppSec & Purple Team Student | Certified Ethical Hacker | Bug Bounty Hunter
 
